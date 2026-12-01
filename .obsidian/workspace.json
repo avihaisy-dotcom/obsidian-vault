@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Git test.md",
+                "file": "Git test 2.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Git test"
+              "title": "Git test 2"
             }
           }
         ],
@@ -226,13 +226,23 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
+          },
+          {
+            "id": "ee173038f8a3e458",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -249,7 +259,7 @@
   "active": "5e686dfb33e3523c",
   "lastOpenFiles": [
     "שאלות לגיא.md",
-    "Git test.md",
+    "Git test 2.md",
     "סיכום פגישה עם ישי - 30.11.2026.md",
     "פגישה דניאל 29.11.26 סקיל BYD.md",
     "סיכום פגישה עם ישי - 30.09.2026.md",
